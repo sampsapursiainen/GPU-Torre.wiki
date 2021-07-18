@@ -1,1 +1,1 @@
-![](https://github.com/sampsapursiainen/GPU-Torre/GPU-Torre_FrontEnd/data/gputorre.png)
+![](https://github.com/sampsapursiainen/GPU-Torre/GPU-Torre-FrontEnd/data/gputorre.png)
